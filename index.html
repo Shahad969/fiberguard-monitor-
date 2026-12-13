@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FiberGuard Monitor</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1628;
+    color: white;
+}
+
+header {
+    background: #12243b;
+    padding: 25px;
+    border-bottom: 1px solid #263b55;
+}
+
+.logo {
+    color: #43d9c2;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header p {
+    color: #a8b8ca;
+}
+
+.container {
+    padding: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.welcome {
+    margin-bottom: 25px;
+}
+
+.welcome h1 {
+    font-size: 27px;
+}
+
+.welcome p {
+    color: #a8b8ca;
+}
+
+.status {
+    background: #153b37;
+    border: 1px solid #267c68;
+    padding: 22px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.status h2 {
+    color: #55e0b5;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #14243a;
+    border: 1px solid #263d57;
+    padding: 22px;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: #a8b8ca;
+}
+
+.value {
+    font-size: 23px;
+    color: #55e0b5;
+    font-weight: bold;
+}
+
+.connection {
+    color: #f5bd57;
+}
+
+.alerts {
+    margin-top: 25px;
+    background: #14243a;
+    padding: 22px;
+    border-radius: 15px;
+}
+
+.alerts p {
+    color: #a8b8ca;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8194aa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🛡 FiberGuard Monitor</div>
+    <p>نظام مراقبة وحماية الألياف الضوئية</p>
+</header>
+
+<div class="container">
+
+    <div class="welcome">
+        <h1>لوحة التحكم</h1>
+        <p>مرحباً بك في نظام مراقبة الألياف الضوئية</p>
+    </div>
+
+    <div class="status">
+        <h2>🟢 الحالة العامة</h2>
+        <p>النظام يعمل بشكل طبيعي</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>〰️ حساس الانحناء</h3>
+            <div class="value">طبيعي</div>
+            <p>حالة انحناء الكيبل</p>
+        </div>
+
+        <div class="card">
+            <h3>📳 حساس الاهتزاز</h3>
+            <div class="value">طبيعي</div>
+            <p>حالة الاهتزاز</p>
+        </div>
+
+        <div class="card">
+            <h3>📡 اتصال ESP32</h3>
+            <div class="value connection">غير متصل</div>
+            <p>حالة الاتصال بالوحدة الرئيسية</p>
+        </div>
+
+    </div>
+
+    <div class="alerts">
+        <h2>🔔 سجل التنبيهات</h2>
+        <p>لا توجد تنبيهات حالياً</p>
+    </div>
+
+</div>
+
+<footer>
+    مشروع تخرج - دعم فني
+    <p>FiberGuard Monitor © 2026</p>
+</footer>
+
+</body>
+</html>
